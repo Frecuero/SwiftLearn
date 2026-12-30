@@ -7,7 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		CE5CB70830E3D1F500AB436E /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = CE5CB70730E3D1F500AB436E /* Core */; };
+		CE59104F30E3E06600EB8146 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = CE59104E30E3E06600EB8146 /* Core */; };
+		CE59105130E3E06600EB8146 /* LessonsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = CE59105030E3E06600EB8146 /* LessonsFeature */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -31,7 +32,6 @@
 		CE5CB6CE30E3CF1800AB436E /* SwiftLearn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftLearn.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE5CB6DB30E3CF1A00AB436E /* SwiftLearnTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftLearnTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE5CB6E530E3CF1A00AB436E /* SwiftLearnUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftLearnUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		CE5CB70630E3D1EE00AB436E /* Core */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Core; path = /Users/user/Documents/GitHub/SwiftLearn/Packages/Core; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -57,7 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CE5CB70830E3D1F500AB436E /* Core in Frameworks */,
+				CE59104F30E3E06600EB8146 /* Core in Frameworks */,
+				CE59105130E3E06600EB8146 /* LessonsFeature in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,13 +79,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		CE59104D30E3E06600EB8146 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		CE5CB6C530E3CF1800AB436E = {
 			isa = PBXGroup;
 			children = (
 				CE5CB6D030E3CF1800AB436E /* SwiftLearn */,
 				CE5CB6DE30E3CF1A00AB436E /* SwiftLearnTests */,
 				CE5CB6E830E3CF1A00AB436E /* SwiftLearnUITests */,
-				CE5CB70530E3D1EE00AB436E /* Frameworks */,
+				CE59104D30E3E06600EB8146 /* Frameworks */,
 				CE5CB6CF30E3CF1800AB436E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -97,14 +105,6 @@
 				CE5CB6E530E3CF1A00AB436E /* SwiftLearnUITests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		CE5CB70530E3D1EE00AB436E /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				CE5CB70630E3D1EE00AB436E /* Core */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -127,7 +127,8 @@
 			);
 			name = SwiftLearn;
 			packageProductDependencies = (
-				CE5CB70730E3D1F500AB436E /* Core */,
+				CE59104E30E3E06600EB8146 /* Core */,
+				CE59105030E3E06600EB8146 /* LessonsFeature */,
 			);
 			productName = SwiftLearn;
 			productReference = CE5CB6CE30E3CF1800AB436E /* SwiftLearn.app */;
@@ -213,7 +214,8 @@
 			mainGroup = CE5CB6C530E3CF1800AB436E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				CE5CB70430E3D1C800AB436E /* XCLocalSwiftPackageReference "Packages/Core" */,
+				CE86ED8530E3DB620057C802 /* XCLocalSwiftPackageReference "Packages/Core" */,
+				CE59104C30E3DFC700EB8146 /* XCLocalSwiftPackageReference "Packages/LessonsFeature" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CE5CB6CF30E3CF1800AB436E /* Products */;
@@ -604,17 +606,26 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		CE5CB70430E3D1C800AB436E /* XCLocalSwiftPackageReference "Packages/Core" */ = {
+		CE59104C30E3DFC700EB8146 /* XCLocalSwiftPackageReference "Packages/LessonsFeature" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LessonsFeature;
+		};
+		CE86ED8530E3DB620057C802 /* XCLocalSwiftPackageReference "Packages/Core" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/Core;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		CE5CB70730E3D1F500AB436E /* Core */ = {
+		CE59104E30E3E06600EB8146 /* Core */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = CE5CB70430E3D1C800AB436E /* XCLocalSwiftPackageReference "Packages/Core" */;
+			package = CE86ED8530E3DB620057C802 /* XCLocalSwiftPackageReference "Packages/Core" */;
 			productName = Core;
+		};
+		CE59105030E3E06600EB8146 /* LessonsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CE59104C30E3DFC700EB8146 /* XCLocalSwiftPackageReference "Packages/LessonsFeature" */;
+			productName = LessonsFeature;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
